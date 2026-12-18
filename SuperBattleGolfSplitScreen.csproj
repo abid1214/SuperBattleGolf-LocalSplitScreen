@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>SuperBattleGolfSplitScreen</AssemblyName>
+    <RootNamespace>SbgSplitScreen</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+    <DebugType>embedded</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Version>1.1.0</Version>
+    <!-- Where the game is installed; override with -p:GameDir=... if yours differs. -->
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Super Battle Golf</GameDir>
+    <ManagedDir>$(GameDir)\Super Battle Golf_Data\Managed</ManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- Thunderstore asks mods made with AI to say so here and in the README. -->
+  <ItemGroup>
+    <AssemblyMetadata Include="AI_Assisted_Creation" Value="Created with generative AI: the code and documentation were written by Claude Opus 5.5 (Anthropic) in Claude Code, under the author's direction." />
+    <AssemblyMetadata Include="AI_Model_Vendor" Value="Anthropic" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <GameReference Include="GameAssembly;SharedAssembly;Steam;AntiCheat;Mirror;Mirror.Components;Mirror.Transports;kcp2k;Facepunch.Steamworks.Win64;Unity.InputSystem;FMODUnity;UniTask;Matthias.ProximityChat.Runtime;Unity.TextMeshPro;Unity.Localization;UnityEngine;UnityEngine.CoreModule;UnityEngine.IMGUIModule;UnityEngine.InputModule;UnityEngine.InputLegacyModule;UnityEngine.TextRenderingModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.AudioModule;UnityEngine.JSONSerializeModule;UnityEngine.PhysicsModule;UnityEngine.AnimationModule;Unity.RenderPipelines.Universal.Runtime;Unity.RenderPipelines.Core.Runtime" />
+    <Reference Include="@(GameReference)">
+      <HintPath>$(ManagedDir)\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,9 @@
+{
+    "name": "LocalSplitScreen",
+    "version_number": "1.1.0",
+    "website_url": "https://github.com/abid1214/SuperBattleGolf-LocalSplitScreen",
+    "description": "Local split-screen for up to 4 players on one PC. Spawns extra game windows, tiles them, and connects them to your local match. One player on keyboard+mouse, the rest on controllers.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+    ]
+}
