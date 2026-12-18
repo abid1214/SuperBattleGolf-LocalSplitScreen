@@ -10,19 +10,19 @@ Everyone plays the normal game: full menus, HUD, items, all courses and modes. E
 
 ## Requirements
 
-- **BepInExPack** (r2modman installs it along with this mod).
+- **r2modman** with **BepInExPack** (installed from r2modman's *Online* tab, see *Install*).
 - **One controller per extra player.** Player 1 can use the keyboard and mouse. Xbox-style (XInput) controllers work best; see *Controllers* below.
 - Enough PC power for several copies of the game. On laptops and integrated graphics, two players is the comfortable limit; see *Performance* below for three or four.
 
 ## Install
 
-With r2modman (recommended):
+1. Download `abid1214-LocalSplitScreen-<version>.zip` from the [latest release](https://github.com/abid1214/SuperBattleGolf-LocalSplitScreen/releases/latest). Don't unzip it.
+2. In r2modman, pick **Super Battle Golf** and select (or create) a profile.
+3. **Online** tab: install **BepInExPack**. (Importing a zip doesn't install it for you.)
+4. **Settings → Import local mod**: choose the zip you downloaded, then confirm.
+5. Click **Start modded**. The game should open as normal.
 
-1. In r2modman, pick **Super Battle Golf** and select (or create) a profile.
-2. **Online** tab: search for **LocalSplitScreen** and install it. BepInExPack is installed with it.
-3. Click **Start modded**. The game should open as normal.
-
-From a zip downloaded from [GitHub releases](https://github.com/abid1214/SuperBattleGolf-LocalSplitScreen/releases): in r2modman, install **BepInExPack** from the *Online* tab first, then use **Settings → Import local mod** and choose the zip.
+To update, import the newer zip the same way.
 
 ## Playing
 
@@ -122,7 +122,7 @@ To build it yourself you need the .NET SDK and the game installed. The project c
 
 ## Made with AI
 
-This mod's code and documentation were written by Claude Opus 5.5 (Anthropic), using Claude Code, under the author's direction. The DLL records this too, in its `AI_Assisted_Creation` and `AI_Model_Vendor` assembly metadata, as Thunderstore asks.
+This mod's code and documentation were written by Claude Opus 5.5 (Anthropic), using Claude Code, under the author's direction. The DLL records this too, in its `AI_Assisted_Creation` and `AI_Model_Vendor` assembly metadata.
 
 ## License
 

@@ -10,6 +10,11 @@
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <Deterministic>true</Deterministic>
     <DebugType>embedded</DebugType>
+    <!-- The DLL carries its debug info: list source files relative to the project, not by this PC's folder paths,
+         and keep the git commit out of it, so the same code always builds the same DLL. -->
+    <PathMap>$(MSBuildProjectDirectory)\=/_/</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <Version>1.1.0</Version>
     <!-- Where the game is installed; override with -p:GameDir=... if yours differs. -->
